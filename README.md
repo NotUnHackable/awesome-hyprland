@@ -3,7 +3,6 @@
 <div align="center">
 
 <!-- Badges -->
-[![Awesome](https://awesome.re/mentioned-badge.svg)](https://github.com/sindresorhus/awesome)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)](https://github.com/NotUnHackable/awesome-hyprland/pulls)
 [![Last Updated](https://img.shields.io/github/last-commit/NotUnHackable/awesome-hyprland)](https://github.com/NotUnHackable/awesome-hyprland)
 [![License: CC0](https://img.shields.io/badge/License-CC0-blue)](LICENSE)
